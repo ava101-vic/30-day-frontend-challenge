@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Media Gallery</title>
+</head>
+<body>
+    <h1>My Media Gallery</h1>
+
+    <p>Welcome to my <b>media page</b>. Here you will find an image, <br>an audio clip, a video and an embedded <i>Youtube video</i></p>
+    
+    <!--Media Section-->
+    <section>
+        <h2>My Favourite Picture</h2>
+
+        <figure>
+            <a href="images/1.jpg" target="_blank" rel="noopener noreferrer">
+                <img src="images/1.jpg" alt="Image Not Found" height="100"width="300">
+            </a>
+
+            <figcaption>A photograph from my personal collection</figcaption>
+        </figure>
+    </section>
+    <hr>
+
+    <!--Audio Section-->
+    <section>
+        <h2>Audio Player</h2>
+
+        <p>Listen to this audio clip</p>
+        <audio controls height="100" width="300">
+            <source src="media/1.mp3" type="audio/mpeg">
+            Your browser does not support audio
+        </audio>
+    </section>
+    <hr>
+
+    <!--Video Section-->
+    <section>
+        <h2>My Video</h2>
+        <p>Watch this <i>short video</i>:</p>
+        <video controls height="100" width="300">
+            <source src="media/1.mp4" type="video/mp4">
+            Your browser does not support video
+        </video>
+    </section>
+    <hr>
+
+    <!--Youtube Video Section-->
+    <section>
+        <h2>My Youtube Video</h2>
+        <p>Watch this video from <b>youtube</b></p>
+        <iframe width="350" height="200" src="https://www.youtube.com/embed/pps-3C0uQFY?si=yB1Zv__fxxmt3LmV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+</body>
+</html>
