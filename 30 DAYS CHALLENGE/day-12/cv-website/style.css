@@ -1,0 +1,183 @@
+
+/* =====================================
+   DAY 12: COLOURS, FONTS, TEXT & BACKGROUNDS
+   ===================================== */
+
+/* 1. COLOUR VARIABLES */
+
+:root {
+    --primary-color: #173B67;
+    --accent-color: #16A6A1;
+    --text-color: #252B36;
+    --background-color: #F3F6FA;
+    --white: #FFFFFF;
+}
+
+/* 2. GENERAL PAGE STYLING */
+
+body {
+    background-color: var(--background-color);
+    font-family: "Roboto", sans-serif;
+    font-size: 1rem;
+    color: var(--text-color);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* 3. MAIN HEADER / HERO SECTION */
+
+header {
+    background-image: linear-gradient(
+        135deg,
+        #173B67,
+        #16A6A1
+    );
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* 4. HEADINGS */
+
+h1, h2, h3, h4 {
+    font-family: "Poppins", sans-serif;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+h1 {
+    font-size: 2rem;
+    color: var(--accent-color);
+}
+
+h2 {
+    font-size: 1.6rem;
+}
+
+h3 {
+    font-size: 1.25rem;
+}
+
+/* 5. MAIN TITLE */
+
+#main-title {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* 6. PARAGRAPHS */
+
+p {
+    font-size: 1rem;
+    line-height: 1.6;
+    letter-spacing: 0.2px;
+}
+
+/* 7. CONTENT CARDS AND SECTIONS */
+
+.card {
+    background-color: var(--white);
+    padding: 20px;
+    margin: 15px;
+    border-radius: 8px;
+}
+
+/* 8. SECTION BACKGROUNDS */
+
+section {
+    background-color: var(--white);
+    padding: 20px;
+    margin: 15px;
+    border-radius: 8px;
+}
+
+/* 9. NAVIGATION LINKS */
+
+nav a {
+    text-decoration: none;
+    color: var(--accent-color);
+    font-weight: 700;
+}
+
+nav a:hover {
+    color: var(--primary-color);
+}
+
+/* 10. PROFILE IMAGE */
+
+figure img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* 11. OTHER LINKS */
+
+a {
+    color: var(--accent-color);
+}
+
+/* 12. LISTS */
+
+li {
+    line-height: 1.8;
+}
+
+/* 13. RESPONSIVE IMAGES */
+
+img {
+    max-width: 100%;
+}
+
+
+/* Main heading */
+h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+/* Section headings */
+h2 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Paragraphs */
+p {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* Navigation text */
+nav a {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Background styling */
+
+header {
+    background: linear-gradient(135deg, #1758b7, #12345b);
+    color: white;
+    padding: 40px 20px;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin: 20px 15px;
+    border-radius: 10px;
+}
+
+.hero {
+    background-color: #eaf2ff;
+    padding: 40px 20px;
+    text-align: center;
+}
