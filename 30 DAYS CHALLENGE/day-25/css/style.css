@@ -1,0 +1,15 @@
+body{
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    justify: center;
+    align-items: center;
+    margin: 50px;
+}
+
+.success{
+    color: green;
+}
+
+.error{
+    color: red;
+}
